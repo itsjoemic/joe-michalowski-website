@@ -1,0 +1,185 @@
+{
+  "manifestVersion": 3,
+  "name": "Joe Michalowski",
+  "namespace": "JoeMichalowski",
+  "files": [
+    "assets/Logos/README.md",
+    "assets/Patterns/README.md",
+    "components/Button/README.md",
+    "components/Card/README.md",
+    "components/Gradients/README.md",
+    "components/Hero/README.md",
+    "components/Highlight/README.md",
+    "components/LinkedInPost/README.md",
+    "components/Logo/README.md",
+    "components/MarginNote/README.md",
+    "components/Patterns/README.md",
+    "components/PhotoDisc/README.md",
+    "components/PullQuote/README.md",
+    "components/Tag/README.md",
+    "components/Testimonial/README.md",
+    "components/bundle.css",
+    "fonts/Fraunces-Variable-Italic.woff2",
+    "fonts/Fraunces-Variable.woff2",
+    "fonts/InstrumentSans-Variable-Italic.woff2",
+    "fonts/InstrumentSans-Variable.woff2",
+    "fonts/ReenieBeanie-Regular.woff2",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "Buttons are chunky, rounded (radius-md) and lift into a sticker shadow on hover, like peeling the emblem off the page."
+    },
+    {
+      "name": "Card",
+      "group": "Layout",
+      "summary": "A contained block for an offer, a step, a service or a case study summary."
+    },
+    {
+      "name": "Gradients",
+      "group": "Brand",
+      "summary": "Gradients stay within one colour family."
+    },
+    {
+      "name": "Hero",
+      "group": "Examples",
+      "summary": "A sample page opening, showing how the pieces combine."
+    },
+    {
+      "name": "Highlight",
+      "group": "Brand",
+      "summary": "The mint highlighter swipe behind a key phrase is the brand's signature move."
+    },
+    {
+      "name": "LinkedInPost",
+      "group": "Examples",
+      "summary": "A sample of the system off the website: a quote graphic for LinkedIn (1200×627)."
+    },
+    {
+      "name": "Logo",
+      "group": "Brand",
+      "summary": "The emblem is the brand's only drawn mark; everything else is built around it."
+    },
+    {
+      "name": "MarginNote",
+      "group": "Brand",
+      "summary": "A short handwritten aside beside the main text: the human voice next to the polished one, like a note in the margin of a Field Notes page."
+    },
+    {
+      "name": "Patterns",
+      "group": "Brand",
+      "summary": "Two patterns that split the brand in half: dots are for the work, the grin is for the people."
+    },
+    {
+      "name": "PhotoDisc",
+      "group": "Brand",
+      "summary": "The emblem's mint circle and white sticker ring, used as the frame behind Joe's headshot."
+    },
+    {
+      "name": "PullQuote",
+      "group": "Text",
+      "summary": "An oversized mint opening mark and an italic Fraunces line, used to break up long articles and case studies."
+    },
+    {
+      "name": "Tag",
+      "group": "Text",
+      "summary": "Small labels: the eyebrow above section titles and pill tags for categories and plan badges."
+    },
+    {
+      "name": "Testimonial",
+      "group": "Layout",
+      "summary": "A client's words on a mint-soft panel with name, title and company."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "emblem.svg",
+        "emblem.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/emblem.svg",
+          "id": "c5c86e3aeba00ff535ddd3ab6916d719"
+        },
+        {
+          "path": "assets/Logos/emblem.png",
+          "id": "a6b91f8aa65e9749e8530cc2ffb35650"
+        }
+      ]
+    },
+    {
+      "name": "Patterns",
+      "order": [
+        "dots-paper.svg",
+        "grin-paper.svg",
+        "grin-violet.svg",
+        "grin-night.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Patterns/dots-paper.svg",
+          "id": "095ecbd2bd7dbff9550940f6cfff4c05"
+        },
+        {
+          "path": "assets/Patterns/grin-paper.svg",
+          "id": "01332611480497de00523415e8de00b5"
+        },
+        {
+          "path": "assets/Patterns/grin-violet.svg",
+          "id": "c8952f3ea4251d6cd7189b3b3990313b"
+        },
+        {
+          "path": "assets/Patterns/grin-night.svg",
+          "id": "e79c650ca751bdc0a5ba061c1c226cf0"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Logos/emblem.png": {
+        "store": "blob",
+        "id": "a6b91f8aa65e9749e8530cc2ffb35650",
+        "bytes": 34689,
+        "type": "image/png"
+      },
+      "assets/Logos/emblem.svg": {
+        "store": "blob",
+        "id": "c5c86e3aeba00ff535ddd3ab6916d719",
+        "bytes": 6650,
+        "type": "image/svg+xml"
+      },
+      "assets/Patterns/dots-paper.svg": {
+        "store": "blob",
+        "id": "095ecbd2bd7dbff9550940f6cfff4c05",
+        "bytes": 196,
+        "type": "image/svg+xml"
+      },
+      "assets/Patterns/grin-night.svg": {
+        "store": "blob",
+        "id": "e79c650ca751bdc0a5ba061c1c226cf0",
+        "bytes": 358,
+        "type": "image/svg+xml"
+      },
+      "assets/Patterns/grin-paper.svg": {
+        "store": "blob",
+        "id": "01332611480497de00523415e8de00b5",
+        "bytes": 358,
+        "type": "image/svg+xml"
+      },
+      "assets/Patterns/grin-violet.svg": {
+        "store": "blob",
+        "id": "c8952f3ea4251d6cd7189b3b3990313b",
+        "bytes": 358,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 42609
+  }
+}

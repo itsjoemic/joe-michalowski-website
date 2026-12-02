@@ -1,0 +1,58 @@
+<!-- @dsCard height=300 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Joe Michalowski</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:300px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:300px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:300px; }
+  .violet { fill:var(--brand-violet); }
+  .mint { fill:var(--brand-mint); }
+  .ring { fill:none; stroke:var(--surface-raised); stroke-width:12; }
+  .soft { fill:var(--mint-soft); }
+  .deep { fill:var(--ink); }
+  .spark { fill:var(--brand-marigold); }
+  .blk { rx:var(--radius-lg); }
+  .arc { fill:none; stroke-width:4; stroke-linecap:round; }
+  .arc.on-violet { stroke:var(--mint-soft); }
+  .arc.on-mint { stroke:var(--brand-night); }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-variation-settings:"SOFT" 100; font-size:72px; line-height:.95; font-weight:600; letter-spacing:-.02em; color:var(--ink); }
+  .tag { margin:var(--space-3) 0 0 3px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 300" width="480" height="300">
+<!--
+  blocks      brand-mint disc r180 (the emblem's circle, largest) · brand-violet slab 144×220 · ink block 96×120 · mint-soft pill 160×48 · brand-marigold disc r24 once (the one spark) ≈ 40% of 960×300
+  arrangement one big disc bleeding off the top-right with its surface-raised sticker ring; violet slab and ink block rise from the bottom edge as satellites
+  pattern     Grin: smile arcs from the emblem ("a literal motif" row), six arcs at a space-7 pitch: mint-soft cut into the violet slab, brand-night on the disc
+  scales      slab and block sides in space-2 multiples, gutters space-4, pill rx = half its 48px height, block corners radius-lg, ring = space-3
+-->
+<circle class="mint" cx="372" cy="56" r="180"/>
+<circle class="ring" cx="372" cy="56" r="180"/>
+<rect class="violet blk" x="24" y="112" width="144" height="220" rx="24"/>
+<rect class="deep blk" x="184" y="208" width="96" height="120" rx="24"/>
+<rect class="soft" x="296" y="252" width="160" height="48" rx="24"/>
+<circle class="spark" cx="232" cy="164" r="24"/>
+<path class="arc on-violet" d="M48 164q16 16 32 0"/>
+<path class="arc on-violet" d="M104 212q16 16 32 0"/>
+<path class="arc on-violet" d="M48 260q16 16 32 0"/>
+<path class="arc on-mint" d="M300 44q16 16 32 0"/>
+<path class="arc on-mint" d="M388 92q16 16 32 0"/>
+<path class="arc on-mint" d="M332 140q16 16 32 0"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Joe<br>Michalowski</h1>
+<p class="tag">Thought leadership from the people who lived it.</p>
+</div>
+</div>
+</body>
+</html>
