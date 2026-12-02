@@ -63,18 +63,14 @@
         </div>
 
         <figure class="hero__media">
-          <!--
-            PLACEHOLDER until the square intro video is recorded.
-            Swap the <img> for:
-            <video controls preload="metadata" playsinline poster="assets/joe-video-poster.jpg">
+          <!-- Intro video. Without JavaScript it shows native controls; with it, the mint play button starts it. -->
+          <div class="jm-video hero__video" data-video>
+            <video controls preload="none" playsinline poster="assets/joe-intro-poster.jpg" width="720" height="720"
+                   aria-label="Intro video: Joe Michalowski introduces himself">
               <source src="assets/joe-intro.mp4" type="video/mp4">
               <track kind="captions" src="assets/joe-intro.vtt" srclang="en" label="English" default>
             </video>
-            and remove the .jm-play button (native controls take over).
-          -->
-          <div class="jm-video hero__video">
-            <img src="assets/joe-headshot.jpg" alt="Joe Michalowski, smiling, arms crossed" width="1000" height="1000">
-            <button class="jm-play hero__play" type="button" aria-label="Play intro video (coming soon)" disabled></button>
+            <button class="jm-play hero__play" type="button" aria-label="Play intro video" hidden></button>
           </div>
           <figcaption class="hero__caption">
             <svg class="hero__caption-arrow" viewBox="0 0 48 40" aria-hidden="true"><defs><marker id="arrow-hero" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1.5L10 6L2 10.5"/></marker></defs><path d="M44 36C26 36 11 28 10 18L10 6" marker-end="url(#arrow-hero)"/></svg>

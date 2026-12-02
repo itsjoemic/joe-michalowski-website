@@ -35,6 +35,22 @@
     });
   }
 
+  /* ---------- hero video: poster + mint play button, native controls once playing ---------- */
+  document.querySelectorAll('[data-video]').forEach(function (box) {
+    var video = box.querySelector('video'), btn = box.querySelector('.hero__play');
+    if (!video || !btn) return;
+    video.controls = false;
+    btn.hidden = false;
+    function start() {
+      btn.hidden = true;
+      video.controls = true;
+      var p = video.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+    btn.addEventListener('click', start);
+    video.addEventListener('play', function () { btn.hidden = true; video.controls = true; });
+  });
+
   /* ---------- pencil connector: highlighted phrase -> margin note ---------- */
   function drawConnectors() {
     document.querySelectorAll('[data-connector]').forEach(function (box) {
