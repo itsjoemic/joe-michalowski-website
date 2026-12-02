@@ -141,7 +141,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-display); font-variation-settings: "SOFT" 100;
   font-weight: 600; font-size: 22px; line-height: 1.3; color: var(--ink-muted);
 }
-.logos__row { overflow: hidden; }
+.logos__row { overflow: hidden; max-width: 1440px; margin: 0 auto; } /* capped so a single set of logos is always wider than what's on screen */
 .logos__row + .logos__row { margin-top: var(--space-3); }
 .logos__track {
   list-style: none; margin: 0; padding: 0;
@@ -169,7 +169,7 @@ a:focus-visible, button:focus-visible {
   flex-wrap: nowrap; justify-content: flex-start; width: max-content;
   column-gap: 0; animation: logos-scroll var(--marquee-duration, 60s) linear infinite;
 }
-.logos__row.is-scrolling .logo { padding-right: var(--space-8); }
+.logos__row.is-scrolling .logo { padding-right: 88px; }
 .logos__row.is-scrolling[data-direction="reverse"] .logos__track { animation-direction: reverse; }
 .logos__row.is-scrolling:hover .logos__track,
 .logos__row.is-scrolling:focus-within .logos__track { animation-play-state: paused; }
