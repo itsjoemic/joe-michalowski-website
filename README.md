@@ -13,7 +13,7 @@ Joe Michalowski's homepage: a single page in plain HTML, CSS and JavaScript. No 
 | `site.js` | Small extras: mobile menu, logo strip scroll, testimonial carousel, the pencil arrows, footer year. The page still works without it. |
 | `tokens.css`, `bundle.css` | The design system's colours, type and `.jm-*` components, copied from `design-system/`. |
 | `fonts/` | Fraunces, Instrument Sans, Reenie Beanie. |
-| `assets/` | Emblem, intro video (`joe-intro.mp4`, captions in `joe-intro.vtt`, thumbnail `joe-intro-poster.jpg`), Joe's cutout for the about card (`joe-cutout.webp`), client logos (`logos/`), testimonial headshots (`people/`). |
+| `assets/` | Emblem, intro video (`joe-intro.mp4`, captions in `joe-intro.vtt`, off until a visitor turns them on, thumbnail `joe-intro-poster.jpg`), Joe's cutout for the about card (`joe-cutout.webp`), client logos (`logos/`), testimonial headshots (`people/`). |
 | `design-system/` | The full design system and brand book (`design-system/README.md`). Reference only: the live page doesn't load anything from here. |
 | `_redirects` | Keeps `design-system/` and this README off the live site. |
 
