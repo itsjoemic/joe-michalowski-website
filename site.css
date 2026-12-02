@@ -309,6 +309,8 @@ a:focus-visible, button:focus-visible {
 }
 .piece:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-sticker); border-color: var(--line-strong); }
 .piece:focus-within { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--focus-ring); }
+.piece__meta { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-3); }
+.piece__format { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
 .piece__title {
   margin: var(--space-5) 0 var(--space-3);
   font-family: var(--font-display); font-variation-settings: "SOFT" 100;

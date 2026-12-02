@@ -36,12 +36,9 @@ Joe Michalowski's homepage: a single page in plain HTML, CSS and JavaScript. No 
 - **Booking link:** `https://calendar.app.google/Rqb1tvWJ6m6D2eED8`, used in the nav, hero, pricing, closing and footer. Search for it to change them all.
 - **Client logos:** each logo is a single-colour PNG mask in `assets/logos/`, tinted in CSS. Each `<li class="logo">` sets a height and `aspect-ratio`. Keep the two rows roughly equal (nine each) so a row never shows the same logo twice at once.
 - **Testimonials:** each one is an `<li class="quote">` in section 7. Headshots are 160×160 WebP files in `assets/people/`. The carousel loops on its own: just add or remove items.
+- **Writing samples:** each `<li class="piece">` in section 6 has a client tag, a format label, the title (which is the link) and a one-line note.
 - **Pricing:** the two `<li class="plan">` cards in section 8.
 - **Intro video:** a 720×720 H.264 MP4 under 25 MB (Cloudflare's per-file limit), plus a WebVTT captions file and a square poster image. The source was 1080×1080; it was scaled down with `ffmpeg -vf scale=720:720 -c:v libx264 -crf 23 -c:a aac -b:a 96k -movflags +faststart`.
-
-## Still to fill in
-
-- **Writing samples:** section 6 has three placeholder cards (client, title, link, one-line note).
 
 ## House rules
 
