@@ -584,3 +584,12 @@ marker path { fill: none; stroke: var(--graphite); stroke-width: 1.75; stroke-li
   .hero__media { width: 100%; max-width: 420px; margin-left: auto; margin-right: auto; }
   .hero__caption { justify-content: center; padding-left: 0; }
 }
+
+/* ---------- primary button hover: lift onto a contrasting sticker shadow ----------
+   The violet button used to sit on a violet shadow, so the two layers blurred together.
+   On paper it now lifts onto mint (the emblem's other colour); on dark grounds the mint
+   button lifts onto lavender. */
+.jm-btn-primary { --btn-lift: var(--brand-mint); }
+[data-theme="night"] .jm-btn-primary { --btn-lift: #b4a3f5; }
+.jm-btn-primary:hover { box-shadow: 4px 4px 0 var(--btn-lift); }
+.jm-btn-primary.jm-btn-sm:hover { box-shadow: 3px 3px 0 var(--btn-lift); }
