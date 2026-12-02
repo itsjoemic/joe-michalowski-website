@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joe Michalowski | Content Consultant</title>
+  <meta name="description" content="I help SMEs share their POVs, creating content that buyers care about.">
+  <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/Fraunces-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/InstrumentSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="bundle.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-nav" data-nav>
+    <div class="wrap site-nav__inner">
+      <a class="lockup" href="#top" aria-label="Joe Michalowski, back to top">
+        <img class="lockup__emblem" src="assets/emblem.svg" alt="" width="44" height="42">
+        <span class="lockup__name">Joe Michalowski</span>
+      </a>
+
+      <nav class="site-nav__links" id="site-menu" aria-label="Main">
+        <a class="nav-link" href="#process">How it works</a>
+        <a class="nav-link" href="#writing">Writing</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link nav-link--icon" href="https://www.linkedin.com/in/josephmichalowski/" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          Connect on LinkedIn
+        </a>
+      </nav>
+
+      <div class="site-nav__actions">
+        <a class="jm-btn jm-btn-primary jm-btn-sm" href="https://calendar.app.google/Rqb1tvWJ6m6D2eED8" target="_blank" rel="noopener">Book a call</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+          <span class="visually-hidden">Menu</span>
+          <span class="menu-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+
+        <div class="hero__copy">
+          <h1 class="jm-display hero__title" id="hero-title">
+            The best content<br class="br-d"> in your company is<br class="br-d"> <span class="jm-mark">stuck in someone's&nbsp;head</span>
+          </h1>
+          <p class="jm-lead hero__lead">
+            I talk to founders and subject matter experts about what they've lived through, pull the big ideas out of their heads, and connect the dots into content your buyers will read and remember.
+          </p>
+          <div class="jm-row hero__actions">
+            <a class="jm-btn jm-btn-primary" href="https://calendar.app.google/Rqb1tvWJ6m6D2eED8" target="_blank" rel="noopener">Book a call <span class="jm-arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <!--
+            PLACEHOLDER until the square intro video is recorded.
+            Swap the <img> for:
+            <video controls preload="metadata" playsinline poster="assets/joe-video-poster.jpg">
+              <source src="assets/joe-intro.mp4" type="video/mp4">
+              <track kind="captions" src="assets/joe-intro.vtt" srclang="en" label="English" default>
+            </video>
+            and remove the .jm-play button (native controls take over).
+          -->
+          <div class="jm-video hero__video">
+            <img src="assets/joe-headshot.jpg" alt="Joe Michalowski, smiling, arms crossed" width="1000" height="1000">
+            <button class="jm-play hero__play" type="button" aria-label="Play intro video (coming soon)" disabled></button>
+          </div>
+          <figcaption class="hero__caption">
+            <svg class="hero__caption-arrow" viewBox="0 0 48 40" aria-hidden="true"><defs><marker id="arrow-hero" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1.5L10 6L2 10.5"/></marker></defs><path d="M44 36C26 36 11 28 10 18L10 6" marker-end="url(#arrow-hero)"/></svg>
+            <span class="jm-note jm-note-tilt">get to know me a bit</span>
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <!-- ============ LOGO STRIP ============ -->
+      <div class="logos" aria-labelledby="logos-title">
+        <h2 class="logos__title wrap" id="logos-title">Some brands I've written content for</h2>
+
+        <!-- Logos are single-colour masks (assets/logos/*.png) tinted ink-muted in CSS.
+             Height is set per logo so wide and compact marks carry equal visual weight. -->
+        <div class="logos__row" data-marquee>
+          <ul class="logos__track" role="list">
+            <li class="logo"><span class="logo-mark" role="img" aria-label="Mosaic" style="--logo:url(assets/logos/mosaic.png);height:23px;aspect-ratio:6.519"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="HiBob" style="--logo:url(assets/logos/hibob.png);height:38px;aspect-ratio:2.487"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="FinQore" style="--logo:url(assets/logos/finqore.png);height:33px;aspect-ratio:3.306"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="The F Suite" style="--logo:url(assets/logos/fsuite.png);height:29px;aspect-ratio:4.331"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="Roamr" style="--logo:url(assets/logos/roamr.png);height:26px;aspect-ratio:5.29"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="TeamOhana" style="--logo:url(assets/logos/teamohana.png);height:27px;aspect-ratio:4.929"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="Ethyca" style="--logo:url(assets/logos/ethyca.png);height:34px;aspect-ratio:3.085"></span></li>
+          </ul>
+        </div>
+        <div class="logos__row" data-marquee data-direction="reverse">
+          <ul class="logos__track" role="list">
+            <li class="logo"><span class="logo-mark" role="img" aria-label="End Close" style="--logo:url(assets/logos/endclose.png);height:26px;aspect-ratio:5.294"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="Petual" style="--logo:url(assets/logos/petual.png);height:31px;aspect-ratio:3.756"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="Bright Point" style="--logo:url(assets/logos/brightpoint.png);height:28px;aspect-ratio:6.331"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="OGM" style="--logo:url(assets/logos/ogm.png);height:32px;aspect-ratio:3.45"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="Numeric" style="--logo:url(assets/logos/numeric.png);height:26px;aspect-ratio:5.425"></span></li>
+            <li class="logo"><span class="logo-mark" role="img" aria-label="Animalz" style="--logo:url(assets/logos/animalz.png);height:31px;aspect-ratio:3.817"></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTIONS STILL TO BUILD (anchors only) ============ -->
+    <div class="wrap" aria-hidden="true"><div class="jm-grin-rule"><svg viewBox="0 0 40 16"><path d="M3 4q17 14 34 0"/></svg></div></div>
+
+    <!-- ============ 4 · ALL KILLER, NO FILLER ============ -->
+    <section class="standard" id="standard" aria-labelledby="standard-title">
+      <div class="wrap standard__grid">
+
+        <div class="standard__head" data-connector>
+          <h2 class="jm-display standard__title" id="standard-title">
+            Buyers want content<br class="br-m"> <span class="standard__keep">that's <span class="standard__line"><span class="jm-mark jm-mark--b" data-connector-from>all killer, no filler</span>.</span></span>
+            Don't get it backwards.
+          </h2>
+          <p class="standard__aside" aria-hidden="true">
+            <span class="jm-note jm-note-tilt" data-connector-to>in the immortal words of Sum&nbsp;41</span>
+          </p>
+          <!-- pencil line drawn by site.js from the highlighted phrase to the note -->
+          <svg class="standard__connector" aria-hidden="true"><defs><marker id="arrow-std" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1.5L10 6L2 10.5"/></marker></defs><path class="c-line" marker-end="url(#arrow-std)"/></svg>
+        </div>
+
+        <div class="standard__body">
+          <p>Your buyers are execs and department leads. They read closely when something's worth it and tune out everything else. They can tell when a piece was written for a search engine or a publishing quota, and they can tell when it came from someone who's done the work.</p>
+          <p>So every piece I write has to pass one test. Would you send it to the prospect you most want to win, knowing they'd read every line?</p>
+          <p class="standard__kicker">This kind of content is slow.<br> It doesn't scale. That's on&nbsp;purpose.</p>
+        </div>
+
+      </div>
+    </section>
+    <!-- ============ 5 · HOW IT WORKS ============ -->
+    <section class="process jm-pat-dots" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <header class="process__head">
+          <h2 class="jm-display process__title" id="process-title">How conversations turn into <span class="jm-mark jm-mark--c">killer content</span></h2>
+          <p class="process__intro">Engagements are month to month, and each month looks about the same.</p>
+        </header>
+
+        <div class="process__steps" data-loop>
+          <ol class="steps" role="list">
+            <li class="step" data-loop-end>
+              <span class="step__num" aria-hidden="true">1</span>
+              <h3 class="step__title">Plan</h3>
+              <p>We start each month by deciding what to write about. I listen to recordings of your sales calls, then we talk through topics and pick the ones where what you sell overlaps with what your buyers are worried about.</p>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">2</span>
+              <h3 class="step__title">Brain dump</h3>
+              <p>For every piece, I interview the person who knows the subject best. Usually that's a founder or an exec who has dealt with the problem firsthand. Most of the good stuff in the final piece comes out of that conversation.</p>
+            </li>
+            <li class="step" data-loop-start>
+              <span class="step__num" aria-hidden="true">3</span>
+              <h3 class="step__title">Write</h3>
+              <p>I turn the interview into a long-form piece, then write LinkedIn posts that pull from it so the ideas keep showing up between articles.</p>
+            </li>
+          </ol>
+
+          <!-- pencil loop from step 3 back to step 1, drawn by site.js -->
+          <svg class="process__loop" aria-hidden="true"><defs><marker id="arrow-loop" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1.5L10 6L2 10.5"/></marker></defs><path class="c-line" marker-end="url(#arrow-loop)"/></svg>
+          <p class="process__loop-label" aria-hidden="true">
+            <svg class="process__loop-mini" viewBox="0 0 44 44" aria-hidden="true"><path d="M36 14a15 15 0 1 0 2 14"/><path d="M36 14l-1-9M36 14l-8.5 2"/></svg>
+            <span class="jm-note jm-note-tilt">repeat monthly, build your library</span>
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ============ 6 · THINGS I'VE WRITTEN ============ -->
+    <!-- PLACEHOLDERS: swap client, title, link and note for each piece -->
+    <section class="writing jm-pat-dots" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+        <header class="writing__head">
+          <h2 class="jm-display writing__title" id="writing-title">A few things I've written</h2>
+        </header>
+        <ul class="pieces" role="list">
+            <li class="piece">
+              <span class="jm-tag piece__client">[Client name]</span>
+              <h3 class="piece__title"><a class="piece__link" href="#" target="_blank" rel="noopener">[Article title goes here, as published]</a></h3>
+              <p class="piece__note">[One line on who it was for and what it covers.]</p>
+              <span class="piece__cta" aria-hidden="true">Read the piece</span>
+            </li>
+            <li class="piece">
+              <span class="jm-tag piece__client">[Client name]</span>
+              <h3 class="piece__title"><a class="piece__link" href="#" target="_blank" rel="noopener">[Article title goes here, as published]</a></h3>
+              <p class="piece__note">[One line on who it was for and what it covers.]</p>
+              <span class="piece__cta" aria-hidden="true">Read the piece</span>
+            </li>
+            <li class="piece">
+              <span class="jm-tag piece__client">[Client name]</span>
+              <h3 class="piece__title"><a class="piece__link" href="#" target="_blank" rel="noopener">[Article title goes here, as published]</a></h3>
+              <p class="piece__note">[One line on who it was for and what it covers.]</p>
+              <span class="piece__cta" aria-hidden="true">Read the piece</span>
+            </li>
+        </ul>
+      </div>
+    </section>
+    <!-- ============ 7 · WORKING WITH ME (the one grin section) ============ -->
+    <section class="people jm-pat-grin" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+
+        <article class="about">
+          <div class="about__side">
+            <div class="about__photo">
+              <img src="assets/joe-cutout.webp" alt="Joe Michalowski" width="640" height="640" loading="lazy">
+            </div>
+            <div class="about__how">
+              <h3 class="about__how-title">How we'll work</h3>
+              <ul class="jm-list">
+                <li>Client work is organized in Notion</li>
+                <li>We talk in Slack, and email when it makes sense</li>
+                <li>Calls are remote, with my trusty Fathom notetaker (and everyone else's)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about__bio">
+            <h2 class="jm-display about__title" id="about-title">Hi, I'm Joe</h2>
+            <p>I switched my college major from chemistry to English, and everyone asked if I was going to be a teacher. My whole family teaches, so it was a fair question. I wanted to get paid to write instead, stumbled into content marketing and never left.</p>
+            <p>After 10+ years, nearly every job I've had comes down to one skill. I sit down with people who know a subject inside and out and turn those conversations into content. I learned it in volume at my first agency job, sharpened it at Animalz and picked up the bigger marketing picture at Mosaic.</p>
+            <p>The calls wander. We go off on tangents, and I ask a lot of follow-up questions. People often wrap up with &ldquo;I hope any of that was useful,&rdquo; and they're usually surprised by what comes back. While we talk, I'm collecting puzzle pieces that look like they belong to different puzzles. Writing is where I figure out how they fit together.</p>
+            <p>I'm probably not your guy if you want growth hacks or one home-run piece that gets all the eyeballs. I like the zero-to-one stage, when you're setting a baseline of quality and getting your big ideas on paper for the first time.</p>
+            <p>When I'm not working, I'm hanging out with my ladies, which is what I call my wife, my daughter and our dog. I read a lot of fiction and comics, and I think about Disney World more than a grown man probably should. Go Birds.</p>
+          </div>
+        </article>
+
+        <div class="quotes" aria-labelledby="quotes-title">
+          <h2 class="jm-display quotes__title" id="quotes-title"><span class="label-panel">What folks say about working together</span></h2>
+          <ul class="quotes__list" role="list" data-carousel tabindex="0" aria-label="Testimonials, scroll sideways for more">
+            <li class="quote">
+              <figure>
+                <blockquote><p>&ldquo;We started working with Joe when we had just launched the website and only had a handful of blog posts. From there, he built out our full content engine. His work played a big part in making Strategic Finance a recognized category.&rdquo;</p></blockquote>
+                <figcaption>
+                  <img src="assets/people/joe-garafalo.webp" alt="" width="56" height="56" loading="lazy">
+                  <span class="quote__who"><b>Joe Garafalo</b>Co-Founder and COO, Mosaic (acq. by HiBob)</span>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="quote">
+              <figure>
+                <blockquote><p>&ldquo;Joe Michalowski has been one of the best marketing folks I've ever worked with. If you need help with content, Joe is fantastic.&rdquo;</p></blockquote>
+                <figcaption>
+                  <img src="assets/people/bill-rausch.webp" alt="" width="56" height="56" loading="lazy">
+                  <span class="quote__who"><b>Bill Rausch</b>Founder, Bright Point Solutions</span>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="quote">
+              <figure>
+                <blockquote><p>&ldquo;I highly recommend Joe Michalowski - His superpower is to [help] companies promote important topics via fireside chats and discussions with experts that can be published as podcasts, webinars, blogs, you name it. Also, he is genuinely curious and a good person to partner with.&rdquo;</p></blockquote>
+                <figcaption>
+                  <img src="assets/people/tushar-makhija.webp" alt="" width="56" height="56" loading="lazy">
+                  <span class="quote__who"><b>Tushar Makhija</b>Co-Founder and CEO, TeamOhana</span>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="quote">
+              <figure>
+                <blockquote><p>&ldquo;When we were just getting started, I reached out to Joe because we were fans of the content and marketing work that Mosaic was doing. He took the time to walk me through how he'd go from zero to one with content. No fluff, just a thoughtful system that would fit our business. The advice gave us a clear starting point.&rdquo;</p></blockquote>
+                <figcaption>
+                  <img src="assets/people/josh-mcclanahan.webp" alt="" width="56" height="56" loading="lazy">
+                  <span class="quote__who"><b>Josh McClanahan</b>Co-Founder and CEO, AccountAim</span>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="quote">
+              <figure>
+                <blockquote><p>&ldquo;Working with Joe made it so much easier to execute a high-impact SEO strategy because the content foundation was so strong. He's deeply committed to quality and has a rare talent for weaving together insights from across the business—turning scattered insights into sharp, meaningful content.&rdquo;</p></blockquote>
+                <figcaption>
+                  <img src="assets/people/nikiya-griffith.webp" alt="" width="56" height="56" loading="lazy">
+                  <span class="quote__who"><b>Nikiya Griffith</b>Director of Organic Growth, BX Studio</span>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="quote">
+              <figure>
+                <blockquote><p>&ldquo;Joe gets the bigger picture that many content marketing people do not. A true talent.&rdquo;</p></blockquote>
+                <figcaption>
+                  <img src="assets/people/mike-geraci.webp" alt="" width="56" height="56" loading="lazy">
+                  <span class="quote__who"><b>Mike Geraci</b>Partner, DRMG</span>
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="quotes__controls" data-carousel-controls>
+            <button class="quotes__btn" type="button" data-dir="-1" aria-label="Previous testimonial">&larr;</button>
+            <button class="quotes__btn" type="button" data-dir="1" aria-label="Next testimonial">&rarr;</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- ============ 8 · PRICING ============ -->
+    <section class="pricing" id="pricing" data-theme="night" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="pricing__head">
+          <h2 class="jm-display pricing__title" id="pricing-title">Pricing</h2>
+          <p class="pricing__intro">Every engagement is a month-to-month retainer that covers planning, interviews, long-form writing and the LinkedIn posts that go with it.</p>
+        </header>
+        <ul class="plans" role="list">
+          <li class="plan">
+            <h3 class="plan__name">Baseline</h3>
+            <p class="plan__desc">For getting your big ideas on paper and showing up consistently.</p>
+            <p class="jm-price plan__price">$4,000<small> /month</small></p>
+            <ul class="jm-list plan__list">
+              <li>A planning call to set the month's topics</li>
+              <li>2 brain dump interviews</li>
+              <li>2 long-form pieces</li>
+              <li>8 LinkedIn posts (4 per piece)</li>
+              <li>A shared Slack channel and Notion workspace</li>
+            </ul>
+          </li>
+          <li class="plan">
+            <h3 class="plan__name">Momentum</h3>
+            <p class="plan__desc">For teams ready to cover more ground and show up more often.</p>
+            <p class="jm-price plan__price">$7,000<small> /month</small></p>
+            <ul class="jm-list plan__list">
+              <li>A planning call to set the month's topics</li>
+              <li>4 brain dump interviews</li>
+              <li>4 long-form pieces</li>
+              <li>16 LinkedIn posts (4 per piece)</li>
+              <li>A shared Slack channel and Notion workspace</li>
+            </ul>
+          </li>
+        </ul>
+        <div class="pricing__foot">
+          <p>Discounts are available for longer engagements.</p>
+          <a class="jm-btn jm-btn-primary" href="https://calendar.app.google/Rqb1tvWJ6m6D2eED8" target="_blank" rel="noopener">Book a call <span class="jm-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+    <!-- ============ 9 · FAQ (native <details>, no JS) ============ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <h2 class="jm-display faq__title" id="faq-title">Questions people ask</h2>
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>How do you measure success?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>We measure success through qualitative measures first. Are your peers, prospects, customers and investors sharing positive feedback about the pieces? Are you getting comments and engagement on LinkedIn posts? Do people reference the content on sales calls? All these questions show whether or not we're heading in the right direction. As we gain momentum, we can look at more quantitative growth metrics.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Who will we work with?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Just me. I don't work with any subcontractors or agencies. Everything we do together will be executed by me personally.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Can we have pieces by multiple SMEs?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Of course. The packages are largely based on volume, but the who, what, where and when of creating and publishing the content will adapt to your needs.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Do you manage our LinkedIn profiles?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>No, I don't actively manage LinkedIn profiles for clients. I provide a calendar of social posts for you to post to your own profile and engage with other users.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Do you optimize pieces for AEO and SEO?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>I don't provide AEO or SEO services. While I believe publishing high-quality editorial content that puts your big ideas on paper can only help those efforts, we won't be doing any prompt research or building our content calendar strictly around LLM or search engine needs.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap" aria-hidden="true"><div class="jm-grin-rule"><svg viewBox="0 0 40 16"><path d="M3 4q17 14 34 0"/></svg></div></div>
+
+    <!-- ============ 10 · CLOSING INVITATION ============ -->
+    <section class="closing" id="contact" aria-labelledby="closing-title">
+      <div class="wrap closing__inner">
+        <h2 class="jm-display closing__title" id="closing-title">Got big ideas <span class="jm-mark">stuck in someone's&nbsp;head?</span></h2>
+        <p class="closing__body">Let's chat for 30 minutes about your content needs. No deck or big sales pitch. (I'll just ask a bunch of questions.)</p>
+        <a class="jm-btn jm-btn-primary" href="https://calendar.app.google/Rqb1tvWJ6m6D2eED8" target="_blank" rel="noopener">Book a call <span class="jm-arrow" aria-hidden="true">→</span></a>
+        <p class="closing__signoff" aria-hidden="true">
+          <svg class="closing__grin" viewBox="0 0 40 16"><path d="M3 4q17 14 34 0"/></svg>
+          <span class="jm-note jm-note-tilt">looking forward to chatting</span>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" data-theme="night">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="lockup lockup--footer" href="#top" aria-label="Joe Michalowski, back to top">
+          <img class="lockup__emblem" src="assets/emblem.svg" alt="" width="52" height="50">
+          <span class="lockup__name">Joe Michalowski</span>
+        </a>
+        <p class="site-footer__line">I help SMEs share their POVs, creating content that buyers care about.</p>
+      </div>
+      <nav class="site-footer__links" aria-label="Footer">
+        <a class="jm-btn jm-btn-primary jm-btn-sm" href="https://calendar.app.google/Rqb1tvWJ6m6D2eED8" target="_blank" rel="noopener">Book a call</a>
+        <a class="site-footer__link" href="https://www.linkedin.com/in/josephmichalowski/" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          Connect on LinkedIn
+        </a>
+      </nav>
+    </div>
+    <div class="wrap site-footer__legal">
+      <p>&copy; <span data-year>2026</span> AT Marketing LLC</p>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>

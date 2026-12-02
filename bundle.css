@@ -1,0 +1,103 @@
+/* ---------- base ---------- */
+body { margin: 0; font-family: var(--font-sans); font-size: 17px; line-height: 1.65; background: var(--surface); color: var(--ink); -webkit-font-smoothing: antialiased; }
+.jm-pad { padding: var(--space-5); }
+.jm-row { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+.jm-stack { display: flex; flex-direction: column; gap: var(--space-4); }
+.jm-display { font-family: var(--font-display); font-variation-settings: "SOFT" 100, "WONK" 0; font-weight: 600; letter-spacing: -0.02em; margin: 0; color: var(--ink); }
+.jm-h1 { font-size: 40px; line-height: 1.1; }
+.jm-h2 { font-size: 30px; line-height: 1.18; }
+.jm-h3 { font-size: 22px; line-height: 1.3; letter-spacing: -0.005em; }
+.jm-xl { font-size: 72px; line-height: 1.02; }
+.jm-l { font-size: 56px; line-height: 1.06; }
+.jm-lead { font-size: 21px; line-height: 1.5; color: var(--ink-muted); margin: 0; }
+.jm-small { font-size: 15px; line-height: 1.5; color: var(--ink-muted); margin: 0; }
+.jm-label { font-size: 12px; line-height: 1.3; color: var(--ink-muted); margin: var(--space-2) 0 0; }
+
+/* ---------- eyebrow + tag ---------- */
+.jm-eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+.jm-tag { display: inline-flex; align-items: center; gap: var(--space-1); font-size: 13px; font-weight: 600; line-height: 1; padding: 7px var(--space-3); border-radius: var(--radius-pill); border: 1.5px solid var(--line-strong); color: var(--accent); background: var(--surface-raised); }
+.jm-tag-mint { background: var(--brand-mint); border-color: var(--brand-mint); color: var(--brand-night); }
+.jm-tag-spark { background: var(--brand-marigold); border-color: var(--brand-night); color: var(--brand-night); box-shadow: 2px 2px 0 var(--brand-night); }
+
+/* ---------- highlight: the signature marker swipe ---------- */
+.jm-mark { color: inherit; background-image: linear-gradient(var(--highlight), var(--highlight)); background-repeat: no-repeat; background-size: 100% 0.42em; background-position: 0 88%; padding: 0 0.06em; margin: 0 -0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.jm-mark-tilt { display: inline-block; transform: rotate(-1.2deg); }
+
+/* ---------- buttons ---------- */
+.jm-btn { font: inherit; font-size: 16px; font-weight: 600; line-height: 1; display: inline-flex; align-items: center; gap: var(--space-2); height: 48px; padding: 0 var(--space-5); border-radius: var(--radius-md); border: 2px solid var(--line-strong); background: var(--surface-raised); color: var(--accent); cursor: pointer; text-decoration: none; transition: transform .12s ease, box-shadow .12s ease; }
+.jm-btn:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-sticker); }
+.jm-btn:active { transform: translate(0, 0); box-shadow: none; }
+.jm-btn:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--focus-ring); }
+.jm-btn-primary { background: var(--action); border-color: var(--action); color: var(--on-action); }
+.jm-btn-text { border-color: transparent; background: none; padding: 0 var(--space-2); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.jm-btn-text:hover { transform: none; box-shadow: none; text-decoration-color: var(--brand-mint); }
+.jm-btn-sm { height: 40px; padding: 0 var(--space-4); font-size: 15px; }
+.jm-arrow { font-family: var(--font-sans); transition: transform .12s ease; }
+.jm-btn:hover .jm-arrow { transform: translateX(3px); }
+
+/* ---------- cards ---------- */
+.jm-card { background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-6); box-shadow: var(--shadow-soft); }
+.jm-card-sticker { border: 2px solid var(--line-strong); box-shadow: var(--shadow-sticker); }
+.jm-price { font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-weight: 600; font-size: 44px; line-height: 1; letter-spacing: -0.02em; color: var(--ink); }
+.jm-price small { font-family: var(--font-sans); font-size: 15px; font-weight: 400; color: var(--ink-muted); letter-spacing: 0; }
+.jm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.jm-list li { display: grid; grid-template-columns: 20px 1fr; gap: var(--space-2); font-size: 16px; line-height: 1.45; }
+.jm-list li::before { content: ""; width: 14px; height: 8px; margin-top: 6px; border: 2.5px solid var(--accent); border-top: 0; border-radius: 0 0 14px 14px; }
+.jm-divider { height: 1px; background: var(--line); border: 0; margin: var(--space-5) 0; }
+
+/* ---------- quotes ---------- */
+.jm-quote { margin: 0; font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-style: italic; font-weight: 400; font-size: 28px; line-height: 1.35; color: var(--ink); }
+.jm-quote-open { display: block; font-family: var(--font-display); font-style: normal; font-weight: 700; font-size: 72px; line-height: 0.6; height: 36px; color: var(--brand-mint); }
+.jm-cite { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-5); font-size: 15px; line-height: 1.35; color: var(--ink-muted); font-style: normal; }
+.jm-cite b { display: block; color: var(--ink); font-weight: 600; }
+.jm-avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--brand-mint); border: 2px solid var(--line-strong); flex: none; }
+.jm-testimonial { background: var(--mint-soft); border-radius: var(--radius-md); padding: var(--space-6); color: #231845; }
+.jm-testimonial .jm-quote { font-size: 22px; color: #231845; }
+.jm-testimonial .jm-cite { color: #5f5a73; }
+.jm-testimonial .jm-cite b { color: #231845; }
+
+/* ---------- patterns ---------- */
+.jm-pat-grin { background-color: var(--surface); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%2340dbb2' stroke-opacity='.45' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M10 20q14 14 28 0M58 68q14 14 28 0M62 22q5-7 10 0M14 70q5-7 10 0'/%3E%3C/g%3E%3C/svg%3E"); }
+.jm-pat-grin-violet { background-color: #4c3491; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.14' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M10 20q14 14 28 0M58 68q14 14 28 0M62 22q5-7 10 0M14 70q5-7 10 0'/%3E%3C/g%3E%3C/svg%3E"); }
+.jm-pat-dots { background-color: var(--surface); background-image: radial-gradient(circle, var(--line) 1.5px, rgba(0,0,0,0) 1.6px); background-size: 24px 24px; background-position: 12px 12px; }
+
+/* ---------- gradients ---------- */
+.jm-g-mint { background: var(--gradient-mint-wash); }
+.jm-g-dusk { background: var(--gradient-dusk); }
+.jm-g-morning { background: var(--gradient-morning); }
+.jm-g-glow { background: var(--gradient-glow), #17112e; }
+
+/* ---------- swatch/specimen helpers for showcase pages ---------- */
+.jm-tile { border-radius: var(--radius-lg); min-height: 140px; padding: var(--space-4); display: flex; flex-direction: column; justify-content: flex-end; font-size: 13px; font-weight: 600; }
+.jm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); }
+
+/* ---------- margin notes: pencil asides ---------- */
+.jm-note { font-family: var(--font-hand); font-size: 34px; line-height: 1.05; font-weight: 400; color: var(--graphite); letter-spacing: 0.01em; }
+.jm-note-l { font-size: 48px; line-height: 1; }
+.jm-note-tilt { display: inline-block; transform: rotate(-3deg); transform-origin: left center; }
+.jm-note-arrow { display: block; width: 56px; height: 32px; color: var(--graphite); }
+.jm-note-arrow path { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.jm-margin { display: grid; grid-template-columns: minmax(0, 640px) 220px; column-gap: var(--space-6); align-items: start; }
+.jm-margin > .jm-aside { padding-top: var(--space-1); }
+@media (max-width: 760px) { .jm-margin { grid-template-columns: 1fr; } .jm-margin > .jm-aside { padding: var(--space-3) 0 0; } .jm-margin .jm-note-arrow { display: none; } }
+.jm-pencil { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='8' preserveAspectRatio='none'%3E%3Cpath d='M1 5c20-3 40 1 60-1s38-2 58 0' fill='none' stroke='%234a4a58' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-size: 100% 0.32em; background-position: 0 100%; padding-bottom: 0.08em; }
+
+/* ---------- photo disc: the emblem's circle as a headshot frame ---------- */
+.jm-photo { position: relative; width: 220px; aspect-ratio: 1; flex: none; }
+.jm-photo::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--brand-mint); box-shadow: 0 0 0 8px #ffffff; }
+.jm-photo > img, .jm-photo > .jm-photo-img { position: absolute; inset: 10%; width: 80%; height: 80%; border-radius: 50%; object-fit: cover; }
+.jm-photo-placeholder { background: var(--mint-soft); display: flex; align-items: center; justify-content: center; text-align: center; color: #4a4a58; font-family: var(--font-hand); font-size: 30px; line-height: 1; }
+
+/* ---------- grin mark: a single smile arc ---------- */
+.jm-grin-rule { display: flex; align-items: center; gap: var(--space-4); color: var(--accent); margin: var(--space-7) 0; }
+.jm-grin-rule::before, .jm-grin-rule::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.jm-grin-rule svg { width: 40px; height: 16px; flex: none; }
+.jm-grin-rule path { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
+
+/* ---------- video intro ---------- */
+.jm-video { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); overflow: hidden; background: var(--gradient-glow), #17112e; border: 2px solid var(--line-strong); box-shadow: var(--shadow-sticker); display: flex; align-items: center; justify-content: center; }
+.jm-video > img, .jm-video > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.jm-play { position: relative; width: 72px; height: 72px; border-radius: 50%; background: var(--brand-mint); box-shadow: 0 0 0 6px #ffffff; display: flex; align-items: center; justify-content: center; }
+.jm-play::after { content: ""; margin-left: 6px; border-left: 22px solid #17112e; border-top: 14px solid rgba(0,0,0,0); border-bottom: 14px solid rgba(0,0,0,0); }
+.jm-caption { display: flex; align-items: flex-end; gap: var(--space-2); margin-bottom: var(--space-2); }
+.jm-caption .jm-note-arrow { margin-bottom: -14px; }

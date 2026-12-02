@@ -1,0 +1,210 @@
+/* Joe Michalowski — generated from tokens.json */
+:root, [data-theme="paper"] {
+  --brand-violet: #4c3491; /* Signature violet, sampled from the emblem's linework and hair. Primary buttons, links, headings accents and sticker shadows on Paper. Paper text on it reads 8.9:1. Never as body text on Night (too dark). */
+  --brand-mint: #40dbb2; /* Signature mint, sampled from the emblem's disc. The highlighter swipe, big background discs, primary button fill on Night. A fill colour only on light grounds: never set text in mint on Paper or white (1.9:1). `brand-night` or `brand-violet` text on mint is fine (9.3:1 / 5.4:1). */
+  --brand-mist: #dad9e2; /* Sampled from the emblem's face shading. Decorative hairlines, dividers and the dot-grid pattern on Paper. Never a control border or text (1.3:1). */
+  --brand-night: #17112e; /* Deepest violet-black. Night page ground, footer bands, text on mint fills. */
+  --brand-marigold: #ffc94a; /* Rare warm spark: a 'New' tag, a single stat callout, star ratings. At most one marigold element per screen. `brand-night` text on it (10.6:1). */
+  --mint-soft: #d4f6ea; /* Pale mint tint. Callout panels, testimonial grounds, the light stop of the mint-wash gradient. `ink` and `ink-muted` both read on it. */
+  --surface: #faf7f2; /* Page background. Warm off-white like good paper, not stark white. */
+  --surface-raised: #ffffff; /* Cards, pricing tiers, form fields sitting on `surface`. */
+  --surface-sunk: #f1eee7; /* Alternating page sections and code/quote wells. */
+  --ink: #231845; /* Headlines and body text on `surface`, `surface-raised`, `surface-sunk` (15:1+ in both themes). */
+  --ink-muted: #5f5a73; /* Secondary copy, captions, meta lines on `surface`, `surface-raised` and `surface-sunk` (5.6:1+ in both themes). */
+  --graphite: #4a4a58; /* Pencil grey for margin notes and hand-drawn arrows and underlines, like a Blackwing on paper. On `surface`, `surface-raised`, `surface-sunk` and `mint-soft` (7.5:1+ Paper, 9.5:1+ Night). Only with the `hand` family. */
+  --accent: #4c3491; /* Links, eyebrows, icon strokes and emphasis text on any surface (7.2:1+ in both themes). */
+  --action: #4c3491; /* Primary button fill. Violet on Paper, mint on Night. */
+  --on-action: #faf7f2; /* Label text on `action` fills (8.9:1 / 10.4:1). */
+  --highlight: #40dbb2; /* The highlighter swipe behind key words. Text over it stays `ink` (9.3:1 Paper / 5.7:1 Night). */
+  --line: #dad9e2; /* Decorative dividers and card hairlines only; not for anything that must be seen to be used. */
+  --line-strong: #4c3491; /* Input borders, outline-button borders, sticker card borders (3:1+ on every surface). */
+  --sticker-shadow: #4c3491; /* Colour of the hard offset 'sticker' shadow. */
+  --focus-ring: #4c3491; /* Keyboard focus: 2px gap in `surface`, then a solid 2px ring in this colour. 8.9:1 / 10.4:1 on the page. */
+  --error: #b42318; /* Form errors only, always with a message, on `surface` and `surface-raised` (6.1:1+). */
+  --shadow-sticker: 4px 4px 0 #4c3491; /* The signature hard offset shadow, like the emblem's sticker outline. Featured card, primary button hover. One or two per screen. */
+  --shadow-sticker-sm: 2px 2px 0 #4c3491; /* Small sticker shadow for tags and pressed buttons. */
+  --shadow-soft: 0 1px 2px rgba(35,24,69,0.06), 0 12px 32px rgba(35,24,69,0.08); /* Quiet lift for ordinary cards. Default when a sticker would be too loud. */
+}
+[data-theme="night"] {
+  --surface: #17112e;
+  --surface-raised: #241a45;
+  --surface-sunk: #100b22;
+  --ink: #f4f1fa;
+  --ink-muted: #a7a1bd;
+  --graphite: #c9c6d6;
+  --accent: #b4a3f5;
+  --action: #40dbb2;
+  --on-action: #17112e;
+  --highlight: #1d6b5c;
+  --line: #3a2f63;
+  --line-strong: #b4a3f5;
+  --sticker-shadow: #40dbb2;
+  --focus-ring: #40dbb2;
+  --error: #ff8a7a;
+  --shadow-sticker: 4px 4px 0 #40dbb2;
+  --shadow-sticker-sm: 2px 2px 0 #40dbb2;
+  --shadow-soft: 0 1px 2px rgba(0,0,0,0.3), 0 12px 32px rgba(0,0,0,0.35);
+}
+:root {
+  --space-1: 4px; /* Icon-to-label gaps. */
+  --space-2: 8px; /* Tight stacks: eyebrow to heading. */
+  --space-3: 12px; /* Tag padding, list item gaps. */
+  --space-4: 16px; /* Paragraph spacing, button horizontal padding (with space-5). */
+  --space-5: 24px; /* Card padding on mobile, grid gutters. */
+  --space-6: 32px; /* Card padding on desktop. */
+  --space-7: 48px; /* Gap between heading block and content. */
+  --space-8: 64px; /* Section padding on mobile. */
+  --space-9: 96px; /* Section padding on desktop. */
+  --space-10: 128px; /* Hero top padding, big breathing room. */
+  --radius-sm: 6px; /* Inputs, small tags. */
+  --radius-md: 12px; /* Buttons, testimonial cards. */
+  --radius-lg: 24px; /* Pricing cards, feature panels, image frames. */
+  --radius-pill: 999px; /* Pills and eyebrow chips. Echoes the emblem's disc. */
+  --gradient-mint-wash: linear-gradient(160deg, #40dbb2 0%, #d4f6ea 100%); /* Hero and CTA band grounds on Paper. Ink text on top. */
+  --gradient-dusk: linear-gradient(160deg, #4c3491 0%, #17112e 100%); /* Dark feature bands, footer, case-study headers. Paper or mint on top. */
+  --gradient-morning: linear-gradient(180deg, #d4f6ea 0%, #faf7f2 70%); /* Subtle top-of-page fade into the Paper surface. */
+  --gradient-glow: radial-gradient(circle at 80% 20%, rgba(64,219,178,0.35) 0%, rgba(64,219,178,0) 55%); /* A mint glow layered over Night or dusk. Never over Paper. */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-hand: "Reenie Beanie", "Bradley Hand", "Segoe Print", cursive;
+  --text-display-xl: 600 72px/1.02 var(--font-display); /* Biggest headline on a page. Fraunces with SOFT 100. */
+  --text-display-l: 600 56px/1.06 var(--font-display); /* Interior page heroes. Mobile hero (display-xl steps down to this). */
+  --text-heading-1: 600 40px/1.1 var(--font-display); /* Section titles. */
+  --text-heading-2: 600 30px/1.18 var(--font-display); /* Card titles, pricing tier names, article H2. */
+  --text-heading-3: 600 22px/1.3 var(--font-display); /* Step titles, article H3. */
+  --text-quote: italic 400 28px/1.35 var(--font-display); /* Pull quotes and testimonial lead lines. */
+  --text-lead: 400 21px/1.5 var(--font-sans); /* Hero subhead and section intros, one paragraph max. */
+  --text-body: 400 17px/1.65 var(--font-sans); /* All running copy. Measure 60–72 characters. */
+  --text-small: 400 15px/1.5 var(--font-sans); /* Captions, fine print, meta lines. */
+  --text-eyebrow: 600 13px/1.2 var(--font-sans); /* Uppercase kicker above section titles, in `accent`. */
+  --text-button: 600 16px/1 var(--font-sans); /* Button and nav labels. Sentence case. */
+  --text-note: 400 34px/1.05 var(--font-hand); /* Margin notes: short handwritten asides in `graphite`. Never below 28px (the face runs small); 2–10 words; lowercase is fine. */
+  --text-note-l: 400 48px/1 var(--font-hand); /* An occasional large hand-written aside beside a headline or photo. Once per page. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.display-l {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 1.06;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.heading-1 {
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.heading-2 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1.18;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.heading-3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.quote {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1.35;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.lead {
+  font-family: var(--font-sans);
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.65;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+.button {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.note {
+  font-family: var(--font-hand);
+  font-size: 34px;
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.note-l {
+  font-family: var(--font-hand);
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-Variable-Italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/InstrumentSans-Variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/InstrumentSans-Variable-Italic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Reenie Beanie";
+  src: url("fonts/ReenieBeanie-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
