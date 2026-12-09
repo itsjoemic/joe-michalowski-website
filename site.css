@@ -188,7 +188,7 @@ a:focus-visible, button:focus-visible {
 }
 
 /* ---------- 4 · all killer, no filler ---------- */
-.standard { padding: var(--space-7) 0 var(--space-10); }
+.standard { padding: var(--space-7) 0 var(--space-8); }
 .standard__head {
   position: relative; width: fit-content; max-width: 100%;
   margin: 0 auto; text-align: center;
@@ -223,7 +223,7 @@ a:focus-visible, button:focus-visible {
 }
 
 @media (max-width: 760px) {
-  .standard { padding: var(--space-6) 0 var(--space-9); }
+  .standard { padding: var(--space-6) 0 var(--space-7); }
   .standard__title { font-size: 34px; }
   .standard__aside { padding-right: var(--space-7); margin-top: var(--space-4); }
   .standard__aside .jm-note { font-size: 30px; }
